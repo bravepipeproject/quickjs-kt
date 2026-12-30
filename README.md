@@ -19,6 +19,8 @@ signing only when a GPG key is configured).
 > `<N>` increments for repatches on the same upstream release and
 > resets on the next upstream bump. Published via JitPack:
 > https://jitpack.io/#bravepipeproject/quickjs-kt
+> Gradle: `com.github.bravepipeproject:quickjs-kt:v1.1.5-kitkat2`
+> (with the JitPack repository declared in settings).
 
 This is a [QuickJS](https://bellard.org/quickjs/) binding for idiomatic Kotlin, inspired by Cash App's [Zipline](https://github.com/cashapp/zipline) (previously Duktape Android) but with more flexibility.
 
