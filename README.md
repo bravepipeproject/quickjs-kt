@@ -11,7 +11,8 @@
 > legacy app (minSdk 19). Upstream requires minSdk 23 and ships a
 > GNU-hash-only `libquickjs.so` that KitKat's linker rejects, so
 > this branch targets API 19 (NDK r23c, `--hash-style=both`,
-> `ANDROID_STL=none`, compat stubs for post-19 pthread symbols).
+> `ANDROID_STL=none`, compat stubs for post-19 pthread symbols,
+signing only when a GPG key is configured).
 > Verified on an API 19 x86 emulator and API 24 devices.
 >
 > **Version scheme:** `v<upstream>-kitkat<N>` (e.g. `v1.1.5-kitkat1`);

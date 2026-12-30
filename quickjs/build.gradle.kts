@@ -9,6 +9,12 @@ plugins {
     id("com.dokar.quickjs.disable-unsupported-platform-tasks")
 }
 
+// Only sign when a GPG key is configured (upstream Maven Central CI).
+// JitPack and local publishing have no key; unsigned local artifacts are fine.
+signing {
+    isRequired = project.hasProperty("signingInMemoryKeyId")
+}
+
 kotlin {
     androidTarget {
         publishLibraryVariants("release")
