@@ -5,6 +5,20 @@
 <img src="./media/async-eval-demo.gif" alt="The async eval demo">
 </div>
 
+> **BravePipe fork: KitKat (API 19) build**
+>
+> This fork of dokar3/quickjs-kt v1.1.5 exists for BravePipe's
+> legacy app (minSdk 19). Upstream requires minSdk 23 and ships a
+> GNU-hash-only `libquickjs.so` that KitKat's linker rejects, so
+> this branch targets API 19 (NDK r23c, `--hash-style=both`,
+> `ANDROID_STL=none`, compat stubs for post-19 pthread symbols).
+> Verified on an API 19 x86 emulator and API 24 devices.
+>
+> **Version scheme:** `v<upstream>-kitkat<N>` (e.g. `v1.1.5-kitkat1`);
+> `<N>` increments for repatches on the same upstream release and
+> resets on the next upstream bump. Published via JitPack:
+> https://jitpack.io/#bravepipeproject/quickjs-kt
+
 This is a [QuickJS](https://bellard.org/quickjs/) binding for idiomatic Kotlin, inspired by Cash App's [Zipline](https://github.com/cashapp/zipline) (previously Duktape Android) but with more flexibility.
 
 ### Another QuickJS wrapper?

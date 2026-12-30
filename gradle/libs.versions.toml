@@ -1,7 +1,7 @@
 [versions]
 android-compileSdk = "37"
 android-targetSdk = "36"
-android-minSdk = "23"
+android-minSdk = "19"
 agp = "9.5.3"
 kotlin = "2.4.21"
 coreKtx = "1.20.0"

@@ -89,6 +89,7 @@ val cmakeFile = file("native/CMakeLists.txt")
 
 android {
     namespace = "com.dokar.quickjs"
+    ndkVersion = "23.2.8568313"
     compileSdk = libs.versions.android.compileSdk.get().toInt()
 
     defaultConfig {
@@ -112,6 +113,7 @@ android {
                     "-DANDROID_TOOLCHAIN=clang",
                     "-DTARGET_PLATFORM=android",
                     "-DLIBRARY_TYPE=shared",
+                    "-DANDROID_STL=none",
                 )
                 cFlags("-fstrict-aliasing")
             }
